@@ -1,0 +1,140 @@
+El lugar llamado Wilaya du Trarza es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '06'. Geográficamente, se encuentra en las coordenadas de latitud 17.8665 y longitud -14.65878. Cuenta con una población estimada de 323903 habitantes.
+
+El lugar llamado Tiris Zemmour es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '11'. Geográficamente, se encuentra en las coordenadas de latitud 24.25 y longitud -9.5. Cuenta con una población estimada de 79129 habitantes.
+
+El lugar llamado Tagant es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '09'. Geográficamente, se encuentra en las coordenadas de latitud 18.66667 y longitud -10.33333. Cuenta con una población estimada de 114760 habitantes.
+
+El lugar llamado Inchiri es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '12'. Geográficamente, se encuentra en las coordenadas de latitud 20 y longitud -15.08333. Cuenta con una población estimada de 29484 habitantes.
+
+El lugar llamado Hodh el Gharbi es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '02'. Geográficamente, se encuentra en las coordenadas de latitud 16.58333 y longitud -9.83333. Cuenta con una población estimada de 403091 habitantes.
+
+El lugar llamado Hodh ech Chargui es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '01'. Geográficamente, se encuentra en las coordenadas de latitud 18.88333 y longitud -7. Cuenta con una población estimada de 625643 habitantes.
+
+El lugar llamado Guidimaka es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '10'. Geográficamente, se encuentra en las coordenadas de latitud 15.38333 y longitud -12.13333. Cuenta con una población estimada de 363075 habitantes.
+
+El lugar llamado Gorgol es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '04'. Geográficamente, se encuentra en las coordenadas de latitud 16 y longitud -12.83333. Cuenta con una población estimada de 442490 habitantes.
+
+El lugar llamado Dakhlet Nouadhibou es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '08'. Geográficamente, se encuentra en las coordenadas de latitud 20.71667 y longitud -16.16667. Cuenta con una población estimada de 184459 habitantes.
+
+El lugar llamado Brakna es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '05'. Geográficamente, se encuentra en las coordenadas de latitud 17.25 y longitud -13.4. Cuenta con una población estimada de 391310 habitantes.
+
+El lugar llamado Assaba es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '03'. Geográficamente, se encuentra en las coordenadas de latitud 16.58333 y longitud -11.58333. Cuenta con una población estimada de 451804 habitantes.
+
+El lugar llamado Adrar es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '07'. Geográficamente, se encuentra en las coordenadas de latitud 20.75 y longitud -10.25. Cuenta con una población estimada de 55354 habitantes.
+
+El lugar llamado Aleg es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '7910308'. Geográficamente, se encuentra en las coordenadas de latitud 16.9645 y longitud -13.72325.
+
+El lugar llamado Rosso Department es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '7910309'. Geográficamente, se encuentra en las coordenadas de latitud 16.585 y longitud -15.72.
+
+El lugar llamado Tidjikja es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '09'. Su código administrativo de segundo nivel es '7910310'. Geográficamente, se encuentra en las coordenadas de latitud 18.4375 y longitud -11.52456.
+
+El lugar llamado Ouad Naga es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '8051339'. Geográficamente, se encuentra en las coordenadas de latitud 18.352 y longitud -15.474.
+
+El lugar llamado Mederdra es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '8051340'. Geográficamente, se encuentra en las coordenadas de latitud 17.141 y longitud -15.659.
+
+El lugar llamado Boutilimit es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '8051341'. Geográficamente, se encuentra en las coordenadas de latitud 18.17 y longitud -14.125.
+
+El lugar llamado Bogué Department es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '8335141'. Geográficamente, se encuentra en las coordenadas de latitud 16.67632 y longitud -14.47105.
+
+El lugar llamado Arafat es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '15'. Su código administrativo de segundo nivel es '9212577'. Geográficamente, se encuentra en las coordenadas de latitud 18.04639 y longitud -15.97194.
+
+El lugar llamado Dar Naim es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '14'. Su código administrativo de segundo nivel es '9212580'. Geográficamente, se encuentra en las coordenadas de latitud 18.11616 y longitud -15.92571.
+
+El lugar llamado Ksar es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '9212586'. Geográficamente, se encuentra en las coordenadas de latitud 18.10222 y longitud -15.955.
+
+El lugar llamado Riad es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '15'. Su código administrativo de segundo nivel es '9212590'. Geográficamente, se encuentra en las coordenadas de latitud 18.00862 y longitud -15.97616.
+
+El lugar llamado Sebkha es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '9212593'. Geográficamente, se encuentra en las coordenadas de latitud 18.07552 y longitud -16.00205.
+
+El lugar llamado Teyarett es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '14'. Su código administrativo de segundo nivel es '9212594'. Geográficamente, se encuentra en las coordenadas de latitud 18.12778 y longitud -15.93917.
+
+El lugar llamado Toujounine es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '14'. Su código administrativo de segundo nivel es '9212597'. Geográficamente, se encuentra en las coordenadas de latitud 18.07169 y longitud -15.90311.
+
+El lugar llamado Selibaby es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '10'. Su código administrativo de segundo nivel es '9212601'. Geográficamente, se encuentra en las coordenadas de latitud 15.20744 y longitud -12.23916.
+
+El lugar llamado Guerou es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '03'. Su código administrativo de segundo nivel es '9212602'. Geográficamente, se encuentra en las coordenadas de latitud 16.86456 y longitud -11.97782.
+
+El lugar llamado Maghama es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '04'. Su código administrativo de segundo nivel es '9212603'. Geográficamente, se encuentra en las coordenadas de latitud 15.54037 y longitud -12.82886.
+
+El lugar llamado R'Kiz es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '9212604'. Geográficamente, se encuentra en las coordenadas de latitud 16.92986 y longitud -15.08271.
+
+El lugar llamado Kiffa es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '03'. Su código administrativo de segundo nivel es '9212605'. Geográficamente, se encuentra en las coordenadas de latitud 16.74974 y longitud -11.3478.
+
+El lugar llamado Aioun es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '9212606'. Geográficamente, se encuentra en las coordenadas de latitud 16.80461 y longitud -9.25297.
+
+El lugar llamado Nema es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '9212608'. Geográficamente, se encuentra en las coordenadas de latitud 16.43284 y longitud -7.3026.
+
+El lugar llamado Timbedra es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '9212609'. Geográficamente, se encuentra en las coordenadas de latitud 16.10191 y longitud -8.18235.
+
+El lugar llamado F'Derik es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '11'. Su código administrativo de segundo nivel es '9212610'. Geográficamente, se encuentra en las coordenadas de latitud 23.56956 y longitud -9.84096.
+
+El lugar llamado Keur-Macene es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '9212614'. Geográficamente, se encuentra en las coordenadas de latitud 16.64184 y longitud -16.27726.
+
+El lugar llamado Aoujeft es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '07'. Su código administrativo de segundo nivel es '9212615'. Geográficamente, se encuentra en las coordenadas de latitud 19.45559 y longitud -13.07394.
+
+El lugar llamado Bir Moghreïn es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '11'. Su código administrativo de segundo nivel es '9212618'. Geográficamente, se encuentra en las coordenadas de latitud 25.61661 y longitud -8.1054.
+
+El lugar llamado Bababe es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '9212619'. Geográficamente, se encuentra en las coordenadas de latitud 16.44817 y longitud -13.93262.
+
+El lugar llamado Ould Yenge es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '10'. Su código administrativo de segundo nivel es '9212620'. Geográficamente, se encuentra en las coordenadas de latitud 15.67602 y longitud -11.88969.
+
+El lugar llamado Amourj es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '9212623'. Geográficamente, se encuentra en las coordenadas de latitud 15.7639 y longitud -7.00961.
+
+El lugar llamado Kankossa es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '03'. Su código administrativo de segundo nivel es '9212624'. Geográficamente, se encuentra en las coordenadas de latitud 15.95629 y longitud -11.16317.
+
+El lugar llamado Tintane es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '9212625'. Geográficamente, se encuentra en las coordenadas de latitud 15.98133 y longitud -10.31841.
+
+El lugar llamado Kobenni es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '9212627'. Geográficamente, se encuentra en las coordenadas de latitud 15.91751 y longitud -9.45314.
+
+El lugar llamado Chinguetti es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '07'. Su código administrativo de segundo nivel es '9212628'. Geográficamente, se encuentra en las coordenadas de latitud 20.59485 y longitud -12.39276.
+
+El lugar llamado Kaedi es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '04'. Su código administrativo de segundo nivel es '9212629'. Geográficamente, se encuentra en las coordenadas de latitud 16.01667 y longitud -13.1602.
+
+El lugar llamado Tichitt es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '09'. Su código administrativo de segundo nivel es '9212630'. Geográficamente, se encuentra en las coordenadas de latitud 18.64739 y longitud -9.79933.
+
+El lugar llamado M'Bagne es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '9212631'. Geográficamente, se encuentra en las coordenadas de latitud 16.25753 y longitud -13.77466.
+
+El lugar llamado Moudjeria es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '09'. Su código administrativo de segundo nivel es '9212633'. Geográficamente, se encuentra en las coordenadas de latitud 17.86771 y longitud -12.19966.
+
+El lugar llamado M'Bout es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '04'. Su código administrativo de segundo nivel es '9212634'. Geográficamente, se encuentra en las coordenadas de latitud 15.99531 y longitud -12.52621.
+
+El lugar llamado Magta-Lahjar es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '9212635'. Geográficamente, se encuentra en las coordenadas de latitud 17.64801 y longitud -12.91817.
+
+El lugar llamado Nouadhibou es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '9212637'. Geográficamente, se encuentra en las coordenadas de latitud 20.92328 y longitud -16.1723.
+
+El lugar llamado Boumdeid es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '03'. Su código administrativo de segundo nivel es '9212638'. Geográficamente, se encuentra en las coordenadas de latitud 17.74736 y longitud -11.25972.
+
+El lugar llamado Akjoujt es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '12'. Su código administrativo de segundo nivel es '9212639'. Geográficamente, se encuentra en las coordenadas de latitud 19.96933 y longitud -15.00897.
+
+El lugar llamado Atar es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '07'. Su código administrativo de segundo nivel es '9212641'. Geográficamente, se encuentra en las coordenadas de latitud 20.69046 y longitud -13.38239.
+
+El lugar llamado Monguel es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '04'. Su código administrativo de segundo nivel es '9212642'. Geográficamente, se encuentra en las coordenadas de latitud 16.44431 y longitud -12.96241.
+
+El lugar llamado Zouerate es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '11'. Su código administrativo de segundo nivel es '9212643'. Geográficamente, se encuentra en las coordenadas de latitud 22.74576 y longitud -12.43554.
+
+El lugar llamado Ouadane es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '07'. Su código administrativo de segundo nivel es '9212644'. Geográficamente, se encuentra en las coordenadas de latitud 21.45958 y longitud -10.94913.
+
+El lugar llamado Oualata es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '9212655'. Geográficamente, se encuentra en las coordenadas de latitud 17.44628 y longitud -7.01165.
+
+El lugar llamado Bassiknou es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '9222754'. Geográficamente, se encuentra en las coordenadas de latitud 15.85 y longitud -5.93583.
+
+El lugar llamado El Mina es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '15'. Su código administrativo de segundo nivel es '9222769'. Geográficamente, se encuentra en las coordenadas de latitud 18.06312 y longitud -15.97869.
+
+El lugar llamado Tevragh Zeina es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '9222773'. Geográficamente, se encuentra en las coordenadas de latitud 18.11011 y longitud -15.99931.
+
+El lugar llamado Tamchekett es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '9226673'. Geográficamente, se encuentra en las coordenadas de latitud 17.24562 y longitud -10.67017.
+
+El lugar llamado Djigueni es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '9226996'. Geográficamente, se encuentra en las coordenadas de latitud 15.75489 y longitud -8.66544.
+
+El lugar llamado Barkeol es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '03'. Su código administrativo de segundo nivel es '9229053'. Geográficamente, se encuentra en las coordenadas de latitud 16.63333 y longitud -12.5.
+
+El lugar llamado Nouakchott Ouest es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '13'. Geográficamente, se encuentra en las coordenadas de latitud 18.26667 y longitud -15.98333. Cuenta con una población estimada de 204881 habitantes.
+
+El lugar llamado Nouakchott Nord es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '14'. Geográficamente, se encuentra en las coordenadas de latitud 18.23333 y longitud -15.91667. Cuenta con una población estimada de 614465 habitantes.
+
+El lugar llamado Nouakchott Sud es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '15'. Geográficamente, se encuentra en las coordenadas de latitud 17.96667 y longitud -15.95. Cuenta con una población estimada de 627415 habitantes.
+
+El lugar llamado Chami es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '11996536'. Geográficamente, se encuentra en las coordenadas de latitud 20.2886 y longitud -15.74408.
+
+El lugar llamado D'har es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'MR'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '11996537'. Geográficamente, se encuentra en las coordenadas de latitud 17.6529 y longitud -6.1587.
+
