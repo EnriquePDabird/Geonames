@@ -53,7 +53,7 @@ def procesar_geonames(archivos_txt, directorio_salida):
         print(f"  -> Guardado exitosamente: {archivo_salida} con {len(df_limpio)} registros.\n")
 
 # Ejecución del script con tus archivos
-archivos_entrada = ['MR.txt', 'GT.txt'] # Asegúrate de que los archivos estén en la misma carpeta
+archivos_entrada = ['MR.txt', 'GT.txt', 'PE.txt'] # Asegúrate de que los archivos estén en la misma carpeta
 carpeta_salida = 'datos_csv_limpios'
 
 procesar_geonames(archivos_entrada, carpeta_salida)

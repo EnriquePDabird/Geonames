@@ -60,7 +60,7 @@ def generar_texto_enriquecido(archivos_csv, directorio_salida):
 
 # Ejecución del script
 # Aquí pondrías los nombres de los archivos CSV que se generaron en el paso anterior
-archivos_limpios = ['datos_csv_limpios/MR_admin_limpio.csv', 'datos_csv_limpios/GT_admin_limpio.csv']
+archivos_limpios = ['datos_csv_limpios/MR_admin_limpio.csv', 'datos_csv_limpios/GT_admin_limpio.csv', 'datos_csv_limpios/PE_admin_limpio.csv']
 carpeta_textos = 'datos_para_rag'
 
 generar_texto_enriquecido(archivos_limpios, carpeta_textos)

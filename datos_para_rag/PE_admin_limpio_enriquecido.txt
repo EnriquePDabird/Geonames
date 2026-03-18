@@ -1,0 +1,444 @@
+El lugar llamado Provincia de Zarumilla es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '24'. Su código administrativo de segundo nivel es '2403'. Geográficamente, se encuentra en las coordenadas de latitud -3.68262 y longitud -80.24681.
+
+El lugar llamado Provincia de Yungay es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0220'. Geográficamente, se encuentra en las coordenadas de latitud -9.189 y longitud -77.73298.
+
+El lugar llamado Provincia de Ucayali es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '16'. Su código administrativo de segundo nivel es '1606'. Geográficamente, se encuentra en las coordenadas de latitud -7.30705 y longitud -75.37762.
+
+El lugar llamado Departamento de Ucayali es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '25'. Geográficamente, se encuentra en las coordenadas de latitud -9.75 y longitud -73.5. Cuenta con una población estimada de 432195 habitantes.
+
+El lugar llamado Provincia de Tumbes es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '24'. Su código administrativo de segundo nivel es '2401'. Geográficamente, se encuentra en las coordenadas de latitud -3.79254 y longitud -80.43368.
+
+El lugar llamado Departamento de Tumbes es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '24'. Geográficamente, se encuentra en las coordenadas de latitud -3.83333 y longitud -80.5. Cuenta con una población estimada de 224863 habitantes.
+
+El lugar llamado Provincia de Trujillo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '1301'. Geográficamente, se encuentra en las coordenadas de latitud -8.07004 y longitud -78.90444.
+
+El lugar llamado Provincia de Talara es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '20'. Su código administrativo de segundo nivel es '2007'. Geográficamente, se encuentra en las coordenadas de latitud -4.46346 y longitud -81.08759.
+
+El lugar llamado Provincia de Sullana es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '20'. Su código administrativo de segundo nivel es '2006'. Geográficamente, se encuentra en las coordenadas de latitud -4.57657 y longitud -80.63051.
+
+El lugar llamado Provincia de Sihuas es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0219'. Geográficamente, se encuentra en las coordenadas de latitud -8.48298 y longitud -77.567.
+
+El lugar llamado Provincia de Santiago de Chuco es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '1310'. Geográficamente, se encuentra en las coordenadas de latitud -8.16636 y longitud -78.15429.
+
+El lugar llamado Provincia de Santa Cruz es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '0613'. Geográficamente, se encuentra en las coordenadas de latitud -6.68125 y longitud -78.97767.
+
+El lugar llamado Provincia de Santa es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0218'. Geográficamente, se encuentra en las coordenadas de latitud -8.95746 y longitud -78.27765.
+
+El lugar llamado Provincia de San Miguel es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '0611'. Geográficamente, se encuentra en las coordenadas de latitud -6.97979 y longitud -78.98192.
+
+El lugar llamado Provincia de San Martín es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '22'. Su código administrativo de segundo nivel es '2209'. Geográficamente, se encuentra en las coordenadas de latitud -6.59184 y longitud -75.77956.
+
+El lugar llamado Departamento de San Martín es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '22'. Geográficamente, se encuentra en las coordenadas de latitud -7 y longitud -76.83333. Cuenta con una población estimada de 813381 habitantes.
+
+El lugar llamado Provincia de San Ignacio es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '0609'. Geográficamente, se encuentra en las coordenadas de latitud -5.19925 y longitud -78.96065.
+
+El lugar llamado Provincia de Rodríguez de Mendoza es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '0106'. Geográficamente, se encuentra en las coordenadas de latitud -6.36524 y longitud -77.44751.
+
+El lugar llamado Provincia de Rioja es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '22'. Su código administrativo de segundo nivel es '2208'. Geográficamente, se encuentra en las coordenadas de latitud -5.87344 y longitud -77.46771.
+
+El lugar llamado Provincia de Requena es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '16'. Su código administrativo de segundo nivel es '1605'. Geográficamente, se encuentra en las coordenadas de latitud -5.96597 y longitud -73.94121.
+
+El lugar llamado Provincia de Pomabamba es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0216'. Geográficamente, se encuentra en las coordenadas de latitud -8.82311 y longitud -77.47559.
+
+El lugar llamado Provincia de Piura es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '20'. Su código administrativo de segundo nivel es '2001'. Geográficamente, se encuentra en las coordenadas de latitud -5.21416 y longitud -80.40617.
+
+El lugar llamado Departamento de Piura es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '20'. Geográficamente, se encuentra en las coordenadas de latitud -5 y longitud -80.33333. Cuenta con una población estimada de 1856809 habitantes.
+
+El lugar llamado Provincia de Pataz es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '1308'. Geográficamente, se encuentra en las coordenadas de latitud -8.20959 y longitud -77.32908.
+
+El lugar llamado Provincia de Pallasca es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0215'. Geográficamente, se encuentra en las coordenadas de latitud -8.31738 y longitud -77.90497.
+
+El lugar llamado Provincia de Paita es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '20'. Su código administrativo de segundo nivel es '2005'. Geográficamente, se encuentra en las coordenadas de latitud -5.10189 y longitud -81.09695.
+
+El lugar llamado Provincia de Pachitea es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '10'. Su código administrativo de segundo nivel es '1008'. Geográficamente, se encuentra en las coordenadas de latitud -9.95262 y longitud -75.8139.
+
+El lugar llamado Provincia de Pacasmayo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '1307'. Geográficamente, se encuentra en las coordenadas de latitud -7.42654 y longitud -79.44151.
+
+El lugar llamado Provincia de Otuzco es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '1306'. Geográficamente, se encuentra en las coordenadas de latitud -7.90457 y longitud -78.56362.
+
+El lugar llamado Provincia de Moyobamba es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '22'. Su código administrativo de segundo nivel es '2201'. Geográficamente, se encuentra en las coordenadas de latitud -5.90527 y longitud -76.99051.
+
+El lugar llamado Provincia de Morropón es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '20'. Su código administrativo de segundo nivel es '2004'. Geográficamente, se encuentra en las coordenadas de latitud -5.2383 y longitud -80.00638.
+
+El lugar llamado Provincia de Maynas es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '16'. Su código administrativo de segundo nivel es '1601'. Geográficamente, se encuentra en las coordenadas de latitud -2.87238 y longitud -73.97295.
+
+El lugar llamado Provincia de Mariscal Luzuriaga es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0213'. Geográficamente, se encuentra en las coordenadas de latitud -8.86949 y longitud -77.27552.
+
+El lugar llamado Provincia de Mariscal Cáceres es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '22'. Su código administrativo de segundo nivel es '2206'. Geográficamente, se encuentra en las coordenadas de latitud -7.2739 y longitud -77.18216.
+
+El lugar llamado Provincia de Marañón es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '10'. Su código administrativo de segundo nivel es '1007'. Geográficamente, se encuentra en las coordenadas de latitud -8.71916 y longitud -76.68794.
+
+El lugar llamado Provincia de Luya es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '0105'. Geográficamente, se encuentra en las coordenadas de latitud -6.34222 y longitud -78.06806.
+
+El lugar llamado Provincia de Loreto es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '16'. Su código administrativo de segundo nivel es '1603'. Geográficamente, se encuentra en las coordenadas de latitud -4.05956 y longitud -75.14965.
+
+El lugar llamado Departamento de Loreto es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '16'. Geográficamente, se encuentra en las coordenadas de latitud -4 y longitud -74.5. Cuenta con una población estimada de 1027559 habitantes.
+
+El lugar llamado Provincia de Leoncio Prado es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '10'. Su código administrativo de segundo nivel es '1006'. Geográficamente, se encuentra en las coordenadas de latitud -9.14859 y longitud -76.
+
+El lugar llamado Provincia de Lambayeque es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '14'. Su código administrativo de segundo nivel es '1403'. Geográficamente, se encuentra en las coordenadas de latitud -6.18756 y longitud -79.97486.
+
+El lugar llamado Departamento de Lambayeque es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '14'. Geográficamente, se encuentra en las coordenadas de latitud -6.33333 y longitud -80. Cuenta con una población estimada de 1091535 habitantes.
+
+El lugar llamado Provincia de Lamas es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '22'. Su código administrativo de segundo nivel es '2205'. Geográficamente, se encuentra en las coordenadas de latitud -6.2206 y longitud -76.45822.
+
+El lugar llamado Departamento de La Libertad es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '13'. Geográficamente, se encuentra en las coordenadas de latitud -8 y longitud -78.5. Cuenta con una población estimada de 1617050 habitantes.
+
+El lugar llamado Provincia de Jaén es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '0608'. Geográficamente, se encuentra en las coordenadas de latitud -5.71074 y longitud -79.00438.
+
+El lugar llamado Provincia de Huaylas es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0212'. Geográficamente, se encuentra en las coordenadas de latitud -8.939 y longitud -77.81951.
+
+El lugar llamado Provincia de Huarmey es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0211'. Geográficamente, se encuentra en las coordenadas de latitud -10.07832 y longitud -77.93619.
+
+El lugar llamado Provincia de Huari es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0210'. Geográficamente, se encuentra en las coordenadas de latitud -9.43117 y longitud -77.10711.
+
+El lugar llamado Provincia de Huaraz es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0201'. Geográficamente, se encuentra en las coordenadas de latitud -9.56109 y longitud -77.64605.
+
+El lugar llamado Provincia de Huánuco es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '10'. Su código administrativo de segundo nivel es '1001'. Geográficamente, se encuentra en las coordenadas de latitud -9.76717 y longitud -76.22052.
+
+El lugar llamado Departamento de Huánuco es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '10'. Geográficamente, se encuentra en las coordenadas de latitud -9.5 y longitud -76. Cuenta con una población estimada de 730871 habitantes.
+
+El lugar llamado Provincia de Huancabamba es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '20'. Su código administrativo de segundo nivel es '2003'. Geográficamente, se encuentra en las coordenadas de latitud -5.4681 y longitud -79.51314.
+
+El lugar llamado Provincia de Huamalíes es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '10'. Su código administrativo de segundo nivel es '1005'. Geográficamente, se encuentra en las coordenadas de latitud -9.37124 y longitud -76.57444.
+
+El lugar llamado Provincia de Huallaga es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '22'. Su código administrativo de segundo nivel es '2204'. Geográficamente, se encuentra en las coordenadas de latitud -6.75664 y longitud -76.90143.
+
+El lugar llamado Provincia de Hualgayoc es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '0607'. Geográficamente, se encuentra en las coordenadas de latitud -6.68 y longitud -78.53.
+
+El lugar llamado Provincia de Ferreñafe es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '14'. Su código administrativo de segundo nivel es '1402'. Geográficamente, se encuentra en las coordenadas de latitud -6.32908 y longitud -79.46171.
+
+El lugar llamado Provincia de Dos de Mayo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '10'. Su código administrativo de segundo nivel es '1003'. Geográficamente, se encuentra en las coordenadas de latitud -9.64548 y longitud -76.70959.
+
+El lugar llamado Provincia de Cutervo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '0606'. Geográficamente, se encuentra en las coordenadas de latitud -6.20714 y longitud -78.82022.
+
+El lugar llamado Provincia de Corongo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0209'. Geográficamente, se encuentra en las coordenadas de latitud -8.57483 y longitud -77.88264.
+
+El lugar llamado Provincia de Coronel Portillo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '25'. Su código administrativo de segundo nivel es '2501'. Geográficamente, se encuentra en las coordenadas de latitud -8.70238 y longitud -73.9459.
+
+El lugar llamado Provincia de Contumazá es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '0605'. Geográficamente, se encuentra en las coordenadas de latitud -7.37587 y longitud -78.96559.
+
+El lugar llamado Provincia de Contralmirante Villar es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '24'. Su código administrativo de segundo nivel es '2402'. Geográficamente, se encuentra en las coordenadas de latitud -3.98298 y longitud -80.72448.
+
+El lugar llamado Provincia de Chota es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '0604'. Geográficamente, se encuentra en las coordenadas de latitud -6.38332 y longitud -79.18055.
+
+El lugar llamado Provincia de Chiclayo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '14'. Su código administrativo de segundo nivel es '1401'. Geográficamente, se encuentra en las coordenadas de latitud -6.80495 y longitud -79.5501.
+
+El lugar llamado Provincia de Chachapoyas es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '0101'. Geográficamente, se encuentra en las coordenadas de latitud -6.2748 y longitud -77.81067.
+
+El lugar llamado Provincia de Celendín es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '0603'. Geográficamente, se encuentra en las coordenadas de latitud -6.79292 y longitud -78.21703.
+
+El lugar llamado Provincia de Casma es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0208'. Geográficamente, se encuentra en las coordenadas de latitud -9.47638 y longitud -78.24738.
+
+El lugar llamado Provincia de Carhuaz es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0206'. Geográficamente, se encuentra en las coordenadas de latitud -9.317 y longitud -77.551.
+
+El lugar llamado Provincia de Cajamarca es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '0601'. Geográficamente, se encuentra en las coordenadas de latitud -7.19721 y longitud -78.46559.
+
+El lugar llamado Departamento de Cajamarca es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Geográficamente, se encuentra en las coordenadas de latitud -6.25 y longitud -78.83333. Cuenta con una población estimada de 1359023 habitantes.
+
+El lugar llamado Provincia de Cajabamba es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '0602'. Geográficamente, se encuentra en las coordenadas de latitud -7.55637 y longitud -78.08903.
+
+El lugar llamado Provincia de Bongará es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '0103'. Geográficamente, se encuentra en las coordenadas de latitud -5.68341 y longitud -77.87308.
+
+El lugar llamado Provincia de Bolívar es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '1303'. Geográficamente, se encuentra en las coordenadas de latitud -7.30143 y longitud -77.73086.
+
+El lugar llamado Provincia de Bagua es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '0102'. Geográficamente, se encuentra en las coordenadas de latitud -5.09006 y longitud -78.39972.
+
+El lugar llamado Provincia de Ayabaca es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '20'. Su código administrativo de segundo nivel es '2002'. Geográficamente, se encuentra en las coordenadas de latitud -4.71384 y longitud -79.80356.
+
+El lugar llamado Provincia de Antonio Raymondi es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0203'. Geográficamente, se encuentra en las coordenadas de latitud -9.11311 y longitud -77.05249.
+
+El lugar llamado Departamento de Ancash es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Geográficamente, se encuentra en las coordenadas de latitud -9.5 y longitud -77.75. Cuenta con una población estimada de 1039415 habitantes.
+
+El lugar llamado Departamento de Amazonas es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '01'. Geográficamente, se encuentra en las coordenadas de latitud -5 y longitud -78.23333. Cuenta con una población estimada de 443025 habitantes.
+
+El lugar llamado Provincia de Alto Amazonas es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '16'. Su código administrativo de segundo nivel es '1602'. Geográficamente, se encuentra en las coordenadas de latitud -5.81276 y longitud -76.10229.
+
+El lugar llamado Provincia de Aija es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0202'. Geográficamente, se encuentra en las coordenadas de latitud -9.77803 y longitud -77.66454.
+
+El lugar llamado Provincia de Ica es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '11'. Su código administrativo de segundo nivel es '1101'. Geográficamente, se encuentra en las coordenadas de latitud -14.27799 y longitud -75.6579.
+
+El lugar llamado Provincia de Yauyos es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '15'. Su código administrativo de segundo nivel es '1510'. Geográficamente, se encuentra en las coordenadas de latitud -12.50281 y longitud -75.9011.
+
+El lugar llamado Provincia de Yauli es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '12'. Su código administrativo de segundo nivel es '1208'. Geográficamente, se encuentra en las coordenadas de latitud -11.52788 y longitud -76.09648.
+
+El lugar llamado Provincia de Víctor Fajardo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '0510'. Geográficamente, se encuentra en las coordenadas de latitud -13.70852 y longitud -74.24719.
+
+El lugar llamado Provincia de Urubamba es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '0813'. Geográficamente, se encuentra en las coordenadas de latitud -13.24043 y longitud -72.25995.
+
+El lugar llamado Provincia de Tayacaja es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '09'. Su código administrativo de segundo nivel es '0907'. Geográficamente, se encuentra en las coordenadas de latitud -12.24202 y longitud -74.76755.
+
+El lugar llamado Provincia de Tarma es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '12'. Su código administrativo de segundo nivel es '1207'. Geográficamente, se encuentra en las coordenadas de latitud -11.40562 y longitud -75.69129.
+
+El lugar llamado Provincia de Tarata es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '23'. Su código administrativo de segundo nivel es '2304'. Geográficamente, se encuentra en las coordenadas de latitud -17.40978 y longitud -69.98273.
+
+El lugar llamado Provincia de Tambopata es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '17'. Su código administrativo de segundo nivel es '1701'. Geográficamente, se encuentra en las coordenadas de latitud -12.19948 y longitud -70.05006.
+
+El lugar llamado Tahuamanu es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '17'. Su código administrativo de segundo nivel es '1703'. Geográficamente, se encuentra en las coordenadas de latitud -11.23086 y longitud -70.25752.
+
+El lugar llamado Provincia de Tacna es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '23'. Su código administrativo de segundo nivel es '2301'. Geográficamente, se encuentra en las coordenadas de latitud -17.97804 y longitud -70.25882.
+
+El lugar llamado Departamento de Tacna es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '23'. Geográficamente, se encuentra en las coordenadas de latitud -17.66667 y longitud -70.33333. Cuenta con una población estimada de 274496 habitantes.
+
+El lugar llamado Provincia de Satipo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '12'. Su código administrativo de segundo nivel es '1206'. Geográficamente, se encuentra en las coordenadas de latitud -11.567 y longitud -74.09367.
+
+El lugar llamado Provincia de San Román es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Su código administrativo de segundo nivel es '2111'. Geográficamente, se encuentra en las coordenadas de latitud -15.70792 y longitud -70.43109.
+
+El lugar llamado Provincia de Sandia es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Su código administrativo de segundo nivel es '2112'. Geográficamente, se encuentra en las coordenadas de latitud -13.8429 y longitud -69.32376.
+
+El lugar llamado Provincia de Recuay es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0217'. Geográficamente, se encuentra en las coordenadas de latitud -9.95959 y longitud -77.42517. Cuenta con una población estimada de 17185 habitantes.
+
+El lugar llamado Provincia de Quispicanchi es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '0812'. Geográficamente, se encuentra en las coordenadas de latitud -13.56821 y longitud -70.98883.
+
+El lugar llamado Provincia de Puno es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Su código administrativo de segundo nivel es '2101'. Geográficamente, se encuentra en las coordenadas de latitud -16.13092 y longitud -70.08682.
+
+El lugar llamado Departamento de Puno es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Geográficamente, se encuentra en las coordenadas de latitud -15 y longitud -70. Cuenta con una población estimada de 1364362 habitantes.
+
+El lugar llamado Provincia de Pisco es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '11'. Su código administrativo de segundo nivel es '1105'. Geográficamente, se encuentra en las coordenadas de latitud -13.80377 y longitud -75.94264.
+
+El lugar llamado Provincia de Paucartambo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '0811'. Geográficamente, se encuentra en las coordenadas de latitud -13.15071 y longitud -71.51398.
+
+El lugar llamado Provincia de Pasco es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '19'. Su código administrativo de segundo nivel es '1901'. Geográficamente, se encuentra en las coordenadas de latitud -10.7225 y longitud -76.11364.
+
+El lugar llamado Departamento de Pasco es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '19'. Geográficamente, se encuentra en las coordenadas de latitud -10.5 y longitud -75.25. Cuenta con una población estimada de 277475 habitantes.
+
+El lugar llamado Provincia de Paruro es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '0810'. Geográficamente, se encuentra en las coordenadas de latitud -13.89274 y longitud -71.91348.
+
+El lugar llamado Provincia de Parinacochas es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '0507'. Geográficamente, se encuentra en las coordenadas de latitud -15.02965 y longitud -73.63487.
+
+El lugar llamado Provincia de Palpa es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '11'. Su código administrativo de segundo nivel es '1104'. Geográficamente, se encuentra en las coordenadas de latitud -14.37519 y longitud -75.17624.
+
+El lugar llamado Provincia de Oxapampa es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '19'. Su código administrativo de segundo nivel es '1903'. Geográficamente, se encuentra en las coordenadas de latitud -10.29505 y longitud -74.94933.
+
+El lugar llamado Nasca es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '11'. Su código administrativo de segundo nivel es '1103'. Geográficamente, se encuentra en las coordenadas de latitud -14.95533 y longitud -75.09131.
+
+El lugar llamado Departamento de Moquegua es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '18'. Geográficamente, se encuentra en las coordenadas de latitud -16.83662 y longitud -70.91992. Cuenta con una población estimada de 174863 habitantes.
+
+El lugar llamado Provincia de Melgar es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Su código administrativo de segundo nivel es '2108'. Geográficamente, se encuentra en las coordenadas de latitud -14.67558 y longitud -70.70322.
+
+El lugar llamado Provincia de Mariscal Nieto es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '18'. Su código administrativo de segundo nivel es '1801'. Geográficamente, se encuentra en las coordenadas de latitud -17.02573 y longitud -70.80488.
+
+El lugar llamado Provincia de Manu es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '17'. Su código administrativo de segundo nivel es '1702'. Geográficamente, se encuentra en las coordenadas de latitud -12.26595 y longitud -71.29033.
+
+El lugar llamado Departamento de Madre de Dios es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '17'. Geográficamente, se encuentra en las coordenadas de latitud -12 y longitud -70.25. Cuenta con una población estimada de 141070 habitantes.
+
+El lugar llamado Provincia de Lucanas es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '0506'. Geográficamente, se encuentra en las coordenadas de latitud -14.61805 y longitud -74.35567.
+
+El lugar llamado Provincia de Lima es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel 'LMA'. Geográficamente, se encuentra en las coordenadas de latitud -12 y longitud -76.83333. Cuenta con una población estimada de 7605742 habitantes.
+
+El lugar llamado Departamento de Lima es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '15'. Geográficamente, se encuentra en las coordenadas de latitud -11.85 y longitud -76.45. Cuenta con una población estimada de 8481415 habitantes.
+
+El lugar llamado Provincia de La Unión es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '04'. Su código administrativo de segundo nivel es '0408'. Geográficamente, se encuentra en las coordenadas de latitud -15.05583 y longitud -72.79345.
+
+El lugar llamado Provincia de Lampa es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Su código administrativo de segundo nivel es '2107'. Geográficamente, se encuentra en las coordenadas de latitud -15.39462 y longitud -70.62606.
+
+El lugar llamado Provincia de La Mar es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '0505'. Geográficamente, se encuentra en las coordenadas de latitud -13.03312 y longitud -73.70571.
+
+El lugar llamado Provincia de La Convención es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '0809'. Geográficamente, se encuentra en las coordenadas de latitud -12.34457 y longitud -72.90429.
+
+El lugar llamado Provincia de Junín es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '12'. Su código administrativo de segundo nivel es '1205'. Geográficamente, se encuentra en las coordenadas de latitud -11.02112 y longitud -75.93779.
+
+El lugar llamado Departamento de Junín es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '12'. Geográficamente, se encuentra en las coordenadas de latitud -11.5 y longitud -75. Cuenta con una población estimada de 1246038 habitantes.
+
+El lugar llamado Provincia de Jauja es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '12'. Su código administrativo de segundo nivel es '1204'. Geográficamente, se encuentra en las coordenadas de latitud -11.726 y longitud -75.547.
+
+El lugar llamado Provincia de Islay es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '04'. Su código administrativo de segundo nivel es '0407'. Geográficamente, se encuentra en las coordenadas de latitud -16.96141 y longitud -71.72446.
+
+El lugar llamado Provincia de Ilo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '18'. Su código administrativo de segundo nivel es '1803'. Geográficamente, se encuentra en las coordenadas de latitud -17.58377 y longitud -71.2127.
+
+El lugar llamado Departamento de Ica es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '11'. Geográficamente, se encuentra en las coordenadas de latitud -14.23333 y longitud -75.56667. Cuenta con una población estimada de 850765 habitantes.
+
+El lugar llamado Provincia de Huarochirí es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '15'. Su código administrativo de segundo nivel es '1507'. Geográficamente, se encuentra en las coordenadas de latitud -11.93421 y longitud -76.42305.
+
+El lugar llamado Provincia de Huaral es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '15'. Su código administrativo de segundo nivel es '1506'. Geográficamente, se encuentra en las coordenadas de latitud -11.25 y longitud -76.91667.
+
+El lugar llamado Provincia de Huanta es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '0504'. Geográficamente, se encuentra en las coordenadas de latitud -12.5351 y longitud -74.16667.
+
+El lugar llamado Provincia de Huancayo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '12'. Su código administrativo de segundo nivel es '1201'. Geográficamente, se encuentra en las coordenadas de latitud -12.17319 y longitud -75.16169.
+
+El lugar llamado Provincia de Huancavelica es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '09'. Su código administrativo de segundo nivel es '0901'. Geográficamente, se encuentra en las coordenadas de latitud -12.72091 y longitud -75.0841.
+
+El lugar llamado Departamento de Huancavelica es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '09'. Geográficamente, se encuentra en las coordenadas de latitud -13 y longitud -75. Cuenta con una población estimada de 454797 habitantes.
+
+El lugar llamado Provincia de Huancané es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Su código administrativo de segundo nivel es '2106'. Geográficamente, se encuentra en las coordenadas de latitud -15.1522 y longitud -69.62123.
+
+El lugar llamado Provincia de Huamanga es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '0501'. Geográficamente, se encuentra en las coordenadas de latitud -13.23829 y longitud -74.20214.
+
+El lugar llamado Provincia de Grau es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '03'. Su código administrativo de segundo nivel es '0307'. Geográficamente, se encuentra en las coordenadas de latitud -14.04786 y longitud -72.61683.
+
+El lugar llamado Provincia de General Sánchez Cerro es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '18'. Su código administrativo de segundo nivel es '1802'. Geográficamente, se encuentra en las coordenadas de latitud -16.41593 y longitud -70.76727.
+
+El lugar llamado Provincia de Espinar es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '0808'. Geográficamente, se encuentra en las coordenadas de latitud -14.82976 y longitud -71.39433.
+
+El lugar llamado Daniel Alcides Carrión es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '19'. Su código administrativo de segundo nivel es '1902'. Geográficamente, se encuentra en las coordenadas de latitud -10.5 y longitud -76.47448.
+
+El lugar llamado Provincia de Cusco es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '0801'. Geográficamente, se encuentra en las coordenadas de latitud -13.52951 y longitud -71.97049.
+
+El lugar llamado Departamento de Cusco es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Geográficamente, se encuentra en las coordenadas de latitud -13 y longitud -72.25. Cuenta con una población estimada de 1171503 habitantes.
+
+El lugar llamado Provincia de Cotabambas es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '03'. Su código administrativo de segundo nivel es '0305'. Geográficamente, se encuentra en las coordenadas de latitud -14.02393 y longitud -72.22393.
+
+El lugar llamado Provincia de Condesuyos es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '04'. Su código administrativo de segundo nivel es '0406'. Geográficamente, se encuentra en las coordenadas de latitud -15.66948 y longitud -72.85726.
+
+El lugar llamado Provincia de Concepción es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '12'. Su código administrativo de segundo nivel es '1202'. Geográficamente, se encuentra en las coordenadas de latitud -11.75 y longitud -75.11645.
+
+El lugar llamado Provincia de Chumbivilcas es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '0807'. Geográficamente, se encuentra en las coordenadas de latitud -14.439 y longitud -71.99362.
+
+El lugar llamado Provincia de Chucuito es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Su código administrativo de segundo nivel es '2104'. Geográficamente, se encuentra en las coordenadas de latitud -16.60545 y longitud -69.35761.
+
+El lugar llamado Provincia de Chincha es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '11'. Su código administrativo de segundo nivel es '1102'. Geográficamente, se encuentra en las coordenadas de latitud -13.31791 y longitud -75.9393.
+
+El lugar llamado Chanchamayo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '12'. Su código administrativo de segundo nivel es '1203'. Geográficamente, se encuentra en las coordenadas de latitud -11.05 y longitud -75.31667.
+
+El lugar llamado Provincia de Caylloma es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '04'. Su código administrativo de segundo nivel es '0405'. Geográficamente, se encuentra en las coordenadas de latitud -15.64462 y longitud -71.55715.
+
+El lugar llamado Provincia de Castrovirreyna es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '09'. Su código administrativo de segundo nivel es '0904'. Geográficamente, se encuentra en las coordenadas de latitud -13.14535 y longitud -75.40598.
+
+El lugar llamado Provincia de Castilla es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '04'. Su código administrativo de segundo nivel es '0404'. Geográficamente, se encuentra en las coordenadas de latitud -15.62481 y longitud -72.37998.
+
+El lugar llamado Provincia de Caravelí es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '04'. Su código administrativo de segundo nivel es '0403'. Geográficamente, se encuentra en las coordenadas de latitud -15.7269 y longitud -74.12762.
+
+El lugar llamado Provincia de Carabaya es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Su código administrativo de segundo nivel es '2103'. Geográficamente, se encuentra en las coordenadas de latitud -13.84769 y longitud -70.22288.
+
+El lugar llamado Provincia de Canta es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '15'. Su código administrativo de segundo nivel es '1504'. Geográficamente, se encuentra en las coordenadas de latitud -11.46667 y longitud -76.61667.
+
+El lugar llamado Provincia de Cangallo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '0502'. Geográficamente, se encuentra en las coordenadas de latitud -13.573 y longitud -74.389.
+
+El lugar llamado Provincia de Cañete es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '15'. Su código administrativo de segundo nivel es '1505'. Geográficamente, se encuentra en las coordenadas de latitud -12.77871 y longitud -76.38438.
+
+El lugar llamado Provincia de Canchis es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '0806'. Geográficamente, se encuentra en las coordenadas de latitud -14.08035 y longitud -71.12653.
+
+El lugar llamado Provincia de Canas es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '0805'. Geográficamente, se encuentra en las coordenadas de latitud -14.45231 y longitud -71.33615.
+
+El lugar llamado Provincia de Camaná es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '04'. Su código administrativo de segundo nivel es '0402'. Geográficamente, se encuentra en las coordenadas de latitud -16.4741 y longitud -72.76633.
+
+El lugar llamado Provincia Constitucional del Callao es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '07'. Geográficamente, se encuentra en las coordenadas de latitud -11.91667 y longitud -77.11667. Cuenta con una población estimada de 1300000 habitantes.
+
+El lugar llamado Provincia de Calca es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '0804'. Geográficamente, se encuentra en las coordenadas de latitud -12.97288 y longitud -72.04383.
+
+El lugar llamado Provincia de Cajatambo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '15'. Su código administrativo de segundo nivel es '1503'. Geográficamente, se encuentra en las coordenadas de latitud -10.52469 y longitud -77.02233.
+
+El lugar llamado Provincia de Bolognesi es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0205'. Geográficamente, se encuentra en las coordenadas de latitud -10.10723 y longitud -77.14804.
+
+El lugar llamado Provincia de Azángaro es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Su código administrativo de segundo nivel es '2102'. Geográficamente, se encuentra en las coordenadas de latitud -14.79061 y longitud -70.16047.
+
+El lugar llamado Provincia de Aymaraes es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '03'. Su código administrativo de segundo nivel es '0304'. Geográficamente, se encuentra en las coordenadas de latitud -14.35286 y longitud -73.24043.
+
+El lugar llamado Departamento de Ayacucho es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '05'. Geográficamente, se encuentra en las coordenadas de latitud -14 y longitud -74.25. Cuenta con una población estimada de 619522 habitantes.
+
+El lugar llamado Provincia de Arequipa es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '04'. Su código administrativo de segundo nivel es '0401'. Geográficamente, se encuentra en las coordenadas de latitud -16.34987 y longitud -71.50827.
+
+El lugar llamado Departamento de Arequipa es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '04'. Geográficamente, se encuentra en las coordenadas de latitud -16 y longitud -72.25. Cuenta con una población estimada de 1218168 habitantes.
+
+El lugar llamado Departamento de Apurímac es una división administrativa de primer nivel (como un estado, departamento o provincia) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '03'. Geográficamente, se encuentra en las coordenadas de latitud -14 y longitud -73. Cuenta con una población estimada de 418882 habitantes.
+
+El lugar llamado Provincia de Antabamba es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '03'. Su código administrativo de segundo nivel es '0303'. Geográficamente, se encuentra en las coordenadas de latitud -14.45336 y longitud -72.72926.
+
+El lugar llamado Provincia de Anta es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '0803'. Geográficamente, se encuentra en las coordenadas de latitud -13.48883 y longitud -72.36923.
+
+El lugar llamado Provincia de Angaraes es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '09'. Su código administrativo de segundo nivel es '0903'. Geográficamente, se encuentra en las coordenadas de latitud -13.04307 y longitud -74.62717.
+
+El lugar llamado Provincia de Andahuaylas es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '03'. Su código administrativo de segundo nivel es '0302'. Geográficamente, se encuentra en las coordenadas de latitud -13.77195 y longitud -73.40231.
+
+El lugar llamado Provincia de Ambo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '10'. Su código administrativo de segundo nivel es '1002'. Geográficamente, se encuentra en las coordenadas de latitud -10.22091 y longitud -76.22729.
+
+El lugar llamado Provincia de Acomayo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '08'. Su código administrativo de segundo nivel es '0802'. Geográficamente, se encuentra en las coordenadas de latitud -13.95575 y longitud -71.6563.
+
+El lugar llamado Provincia de Acobamba es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '09'. Su código administrativo de segundo nivel es '0902'. Geográficamente, se encuentra en las coordenadas de latitud -12.80264 y longitud -74.58371.
+
+El lugar llamado Provincia de Abancay es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '03'. Su código administrativo de segundo nivel es '0301'. Geográficamente, se encuentra en las coordenadas de latitud -13.72569 y longitud -72.8385.
+
+El lugar llamado Provincia de Chupaca es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '12'. Su código administrativo de segundo nivel es '1209'. Geográficamente, se encuentra en las coordenadas de latitud -12.3 y longitud -75.433. Cuenta con una población estimada de 51340 habitantes.
+
+El lugar llamado Provincia de Churcampa es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '09'. Su código administrativo de segundo nivel es '0905'. Geográficamente, se encuentra en las coordenadas de latitud -12.6 y longitud -74.52.
+
+El lugar llamado Provincia de Sucre es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '0509'. Geográficamente, se encuentra en las coordenadas de latitud -14.103 y longitud -73.786.
+
+El lugar llamado Provincia de Huanca Sancos es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '0503'. Geográficamente, se encuentra en las coordenadas de latitud -14.076 y longitud -74.428.
+
+El lugar llamado Provincia de Vilcas Huamán es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '0511'. Geográficamente, se encuentra en las coordenadas de latitud -13.632 y longitud -73.888.
+
+El lugar llamado Sanchez Carrion es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '1309'. Geográficamente, se encuentra en las coordenadas de latitud -7.78538 y longitud -77.92586.
+
+El lugar llamado Condorcanqui es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '0104'. Geográficamente, se encuentra en las coordenadas de latitud -4.16515 y longitud -78.0384.
+
+El lugar llamado Utcubamba es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '01'. Su código administrativo de segundo nivel es '0107'. Geográficamente, se encuentra en las coordenadas de latitud -5.77031 y longitud -78.3285.
+
+El lugar llamado Asuncion es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0204'. Geográficamente, se encuentra en las coordenadas de latitud -9.18987 y longitud -77.39878.
+
+El lugar llamado Carlos Fermin Fitzcarrald es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0207'. Geográficamente, se encuentra en las coordenadas de latitud -9.04415 y longitud -77.24168.
+
+El lugar llamado Ocros es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '02'. Su código administrativo de segundo nivel es '0214'. Geográficamente, se encuentra en las coordenadas de latitud -10.48906 y longitud -77.4295.
+
+El lugar llamado Chincheros es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '03'. Su código administrativo de segundo nivel es '0306'. Geográficamente, se encuentra en las coordenadas de latitud -13.47005 y longitud -73.67162.
+
+El lugar llamado Paucar Del Sara Sara es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '05'. Su código administrativo de segundo nivel es '0508'. Geográficamente, se encuentra en las coordenadas de latitud -15.12275 y longitud -73.26177.
+
+El lugar llamado San Marcos es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '0610'. Geográficamente, se encuentra en las coordenadas de latitud -7.28278 y longitud -78.06054.
+
+El lugar llamado San Pablo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '06'. Su código administrativo de segundo nivel es '0612'. Geográficamente, se encuentra en las coordenadas de latitud -7.0751 y longitud -78.74922.
+
+El lugar llamado Huaytara es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '09'. Su código administrativo de segundo nivel es '0906'. Geográficamente, se encuentra en las coordenadas de latitud -13.65616 y longitud -75.09234.
+
+El lugar llamado Huacaybamba es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '10'. Su código administrativo de segundo nivel es '1004'. Geográficamente, se encuentra en las coordenadas de latitud -8.9948 y longitud -76.81027.
+
+El lugar llamado Puerto Inca es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '10'. Su código administrativo de segundo nivel es '1009'. Geográficamente, se encuentra en las coordenadas de latitud -9.36696 y longitud -75.08958.
+
+El lugar llamado Lauricocha es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '10'. Su código administrativo de segundo nivel es '1010'. Geográficamente, se encuentra en las coordenadas de latitud -10.20055 y longitud -76.70359.
+
+El lugar llamado Yarowilca es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '10'. Su código administrativo de segundo nivel es '1011'. Geográficamente, se encuentra en las coordenadas de latitud -9.80263 y longitud -76.59516.
+
+El lugar llamado Ascope es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '1302'. Geográficamente, se encuentra en las coordenadas de latitud -7.72414 y longitud -79.15151.
+
+El lugar llamado Chepen es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '1304'. Geográficamente, se encuentra en las coordenadas de latitud -7.14367 y longitud -79.45674.
+
+El lugar llamado Julcan es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '1305'. Geográficamente, se encuentra en las coordenadas de latitud -8.17238 y longitud -78.46356.
+
+El lugar llamado Gran Chimu es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '1311'. Geográficamente, se encuentra en las coordenadas de latitud -7.57976 y longitud -78.64718.
+
+El lugar llamado Viru es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '13'. Su código administrativo de segundo nivel es '1312'. Geográficamente, se encuentra en las coordenadas de latitud -8.52199 y longitud -78.60355.
+
+El lugar llamado Barranca es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '15'. Su código administrativo de segundo nivel es '1502'. Geográficamente, se encuentra en las coordenadas de latitud -10.66599 y longitud -77.65707.
+
+El lugar llamado Huaura es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '15'. Su código administrativo de segundo nivel es '1508'. Geográficamente, se encuentra en las coordenadas de latitud -11.03363 y longitud -77.23795.
+
+El lugar llamado Oyon es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '15'. Su código administrativo de segundo nivel es '1509'. Geográficamente, se encuentra en las coordenadas de latitud -10.75869 y longitud -76.87634.
+
+El lugar llamado Mariscal Ramon Castilla es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '16'. Su código administrativo de segundo nivel es '1604'. Geográficamente, se encuentra en las coordenadas de latitud -3.92682 y longitud -71.70057.
+
+El lugar llamado Datem del Marañón es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '16'. Su código administrativo de segundo nivel es '1607'. Geográficamente, se encuentra en las coordenadas de latitud -4.13614 y longitud -76.97788.
+
+El lugar llamado Sechura es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '20'. Su código administrativo de segundo nivel es '2008'. Geográficamente, se encuentra en las coordenadas de latitud -5.87051 y longitud -80.67181.
+
+El lugar llamado El Collao es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Su código administrativo de segundo nivel es '2105'. Geográficamente, se encuentra en las coordenadas de latitud -16.72641 y longitud -69.75515.
+
+El lugar llamado Moho es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Su código administrativo de segundo nivel es '2109'. Geográficamente, se encuentra en las coordenadas de latitud -15.33508 y longitud -69.3803.
+
+El lugar llamado San Antonio De Putina es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Su código administrativo de segundo nivel es '2110'. Geográficamente, se encuentra en las coordenadas de latitud -14.71175 y longitud -69.61559.
+
+El lugar llamado Yunguyo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '21'. Su código administrativo de segundo nivel es '2113'. Geográficamente, se encuentra en las coordenadas de latitud -16.30571 y longitud -69.11787.
+
+El lugar llamado Bellavista es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '22'. Su código administrativo de segundo nivel es '2202'. Geográficamente, se encuentra en las coordenadas de latitud -7.63825 y longitud -76.31932.
+
+El lugar llamado El Dorado es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '22'. Su código administrativo de segundo nivel es '2203'. Geográficamente, se encuentra en las coordenadas de latitud -6.56298 y longitud -76.7413.
+
+El lugar llamado Picota es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '22'. Su código administrativo de segundo nivel es '2207'. Geográficamente, se encuentra en las coordenadas de latitud -6.90221 y longitud -76.25573.
+
+El lugar llamado Tocache es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '22'. Su código administrativo de segundo nivel es '2210'. Geográficamente, se encuentra en las coordenadas de latitud -8.2493 y longitud -76.63451.
+
+El lugar llamado Candarave es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '23'. Su código administrativo de segundo nivel es '2302'. Geográficamente, se encuentra en las coordenadas de latitud -17.11397 y longitud -70.30211.
+
+El lugar llamado Jorge Basadre es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '23'. Su código administrativo de segundo nivel es '2303'. Geográficamente, se encuentra en las coordenadas de latitud -17.57919 y longitud -70.73083.
+
+El lugar llamado Atalaya es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '25'. Su código administrativo de segundo nivel es '2502'. Geográficamente, se encuentra en las coordenadas de latitud -10.3898 y longitud -73.21977.
+
+El lugar llamado Padre Abad es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '25'. Su código administrativo de segundo nivel es '2503'. Geográficamente, se encuentra en las coordenadas de latitud -8.7968 y longitud -75.4285.
+
+El lugar llamado Purus es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '25'. Su código administrativo de segundo nivel es '2504'. Geográficamente, se encuentra en las coordenadas de latitud -10.37331 y longitud -71.58231.
+
+El lugar llamado Callao es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '07'. Su código administrativo de segundo nivel es '0701'. Geográficamente, se encuentra en las coordenadas de latitud -11.94753 y longitud -77.10365.
+
+El lugar llamado Lima es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '15'. Su código administrativo de segundo nivel es '1501'. Geográficamente, se encuentra en las coordenadas de latitud -12.0179 y longitud -76.90432.
+
+El lugar llamado Putumayo es una división administrativa de segundo nivel (como un municipio, cantón o condado) ubicado en el país con código ISO 'PE'. Pertenece a la región principal con código administrativo de primer nivel '16'. Su código administrativo de segundo nivel es '1608'. Geográficamente, se encuentra en las coordenadas de latitud -2.45046 y longitud -72.66729.
+
